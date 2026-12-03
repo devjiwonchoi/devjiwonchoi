@@ -16,7 +16,7 @@ jobs:
       next-version: '16.6.0-canary.1'
       app-path: '.'
       policy: security
-      agent: codex
+      agent: claude
       auth: api-key
       model: ''
       effort: ''
